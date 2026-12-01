@@ -5,9 +5,9 @@
 
 > 🤖 数据来源：GitHub API / GitHub Trending / 技术媒体交叉验证 | 数据真实可查
 >
-> 📊 收录 **23 大类 / 455 个开源项目**，统一 5 列表格；星数经 GitHub API 实测，精确采集时间见 `data/projects.json` 的 `stars_as_of` 字段。
+> 📊 收录 **23 大类 / 458 个开源项目**，统一 5 列表格；星数经 GitHub API 实测，精确采集时间见 `data/projects.json` 的 `stars_as_of` 字段。
 >
-> 📅 最新分析：[2026-11-18 · Agent 生态周报](analysis/2026-11-18.md) — 覆盖 11.03—11.18 的两周星数对比、重大事件与趋势判断。
+> 📅 最新分析：[2026-12-01 · Agent 生态周报](analysis/2026-12-01.md) — 覆盖 11.18—12.01 的星数变化、重大事件与趋势判断。
 
 ![AI 开发者必备 Agent 开源生态图谱](assets/intro.png)
 
@@ -24,7 +24,7 @@
 | 七 | 🏋️ 训练 / 微调 | LoRA 生态稳定盘 | 10 | Unsloth |
 | 八 | 🎨 图像 / 视频生成 | 开源剪辑与 Agent 视频流水线 | 26 | SD WebUI |
 | 九 | 🎤 语音 / 音频 | 本地语音工作室双雄 | 13 | Whisper |
-| 十 | 👁️ 计算机视觉 | OCR 与分割 | 7 | OpenCV |
+| 十 | 👁️ 计算机视觉 | OCR 与分割 | 8 | OpenCV |
 | 十一 | 🗄️ 向量数据库 | 六强格局 | 6 | Milvus |
 | 十二 | 🔢 嵌入 / 检索 | 多模态嵌入补位 | 3 | Jina |
 | 十三 | 🔌 协议 / 标准化 | MCP 事实标准 + Agent-Native 工具层 | 16 | awesome-mcp-servers |
@@ -34,11 +34,11 @@
 | 十七 | 🛡️ AI 安全与防护 | 事前扫描 + 事中拦截 + 事后审计 | 14 | strix |
 | 十八 | 💰 AI 金融 / 量化 | 多 Agent 投研 | 5 | TradingAgents |
 | 十九 | 🏢 Agent 办公自动化 | 并行 Agent 调度与 Office 套件 | 5 | orca |
-| 二十 | 🧠 大模型（开源权重） | 开源 vs 开权重之争 | 30 | DeepSeek-V3/V4 |
+| 二十 | 🧠 大模型（开源权重） | 开源 vs 开权重之争 | 32 | DeepSeek-V3/V4 |
 | 二十一 | 🏗️ 基础框架 | 底座稳定盘 | 9 | TensorFlow |
 | 二十二 | 🤖 具身智能 / 机器人 | 世界模型 + VLA | 10 | UnifoLM-WLA-1.0 |
 | 二十三 | 📚 AI 学习教程 / 路线图 | 开源书 / 体系课 / 从零实现 / Cookbook / 中文社区 | 49 | awesome-llm-apps |
-| **合计** | **23 大类** | **框架 → 技能 → 记忆 → 推理 → 安全 → 具身 → 教程** | **455** | — |
+| **合计** | **23 大类** | **框架 → 技能 → 记忆 → 推理 → 安全 → 具身 → 教程** | **458** | — |
 
 ## 📅 分析存档
 
@@ -46,6 +46,7 @@
 
 | 日期 | 覆盖区间 | 内容 |
 | :---: | :--- | :--- |
+| [2026-12-01](analysis/2026-12-01.md) | 11-18 — 12-01 | 两周星数对比 · 重大变化速览 · 趋势判断 · 新增收录 |
 | [2026-11-18](analysis/2026-11-18.md) | 11-03 — 11-18 | 两周星数对比 · 重大变化速览 · 趋势判断 · 新面孔 |
 | [2026-11-03](analysis/2026-11-03.md) | 10-20 — 11-02 | 重大变化速览 · 十大趋势 · 选型四问 · 三个警惕信号 |
 
@@ -419,7 +420,7 @@
 | :--- | :---: | :---: | :--- | :--- |
 | [**Whisper**](https://github.com/openai/whisper) | ⭐ **114k** | Python | OpenAI | OpenAI出品的语音识别标杆模型，支持99种语言。 |
 | [**VoiceStudio**](https://blog.csdn.net/weixin_45635831/article/details/167177296) | ⭐ **96.8k** | Python | — | 🆕 **2026年10月初热榜（9月3日仅1.47万→一个月内近5倍蹿升）**。本地优先语音创作平台——TTS/ASR/语音克隆一体，全部在自己的机器上跑。与Voicebox正面竞争"开源语音工作室"定位，是10月语音赛道最大黑马。 |
-| [**GPT-SoVITS**](https://github.com/RVC-Boss/GPT-SoVITS) | ⭐ **90** | Python | RVC-Boss | 少样本语音克隆与合成。 |
+| [**GPT-SoVITS**](https://github.com/RVC-Boss/GPT-SoVITS) | ⭐ — | Python | RVC-Boss | 少样本语音克隆与合成。 |
 | [**Voicebox**](https://github.com/jamiepine/voicebox) | ⭐ **61.6k** | TypeScript | jamiepine | 🆕 开源AI语音工作室。"Clone, dictate, create"——包含语音克隆、转录、音频编辑、本地模型等能力，在自己的机器上运行。适合产品Demo配音、播客制作和Agent语音输出。 |
 | [**TTS (Coqui)**](https://github.com/coqui-ai/TTS) | ⭐ **46.3k** | Python | coqui-ai | 深度学习语音合成全能库。 |
 | [**ChatTTS**](https://github.com/2noise/ChatTTS) | ⭐ **40k** | Python | 2noise | 专为对话场景优化的TTS模型。 |
@@ -442,6 +443,7 @@
 | [**GroundingDINO**](https://github.com/IDEA-Research/GroundingDINO) | ⭐ **10.8k** | Python | IDEA-Research | 开放词汇目标检测。 |
 | [**Unlimited-OCR**](https://huggingface.co/baidu/Unlimited-OCR) | ⭐ **1.2k+** | Python | baidu | 🆕 百度出品的开源权重视觉语言模型，专为OCR场景优化。支持PDF高亮——不仅能识别文字，还能标注文字在页面上的位置。可在单张消费级GPU上运行，MIT许可。 |
 | [**Mistral OCR 4**](https://huggingface.co/mistralai/mistral-ocr) | ⭐ **N/A** | Python | mistralai | 🆕 Mistral AI出品（2026年6月23日），支持170语言的文档模型。返回带边界框、块类型和逐词置信度的结构化页面，是OCR领域的强劲新选手。 |
+| [**Depth Pro 2**](https://apple-aiml-research.github.io/ml-depth-pro-2/) | ⭐ 新项目 | Python | Apple | **「单目度量深度估计」** 一张照片或一段视频即可还原每个像素的米制深度，全分辨率联合时序推理同时保住边界锐利与时序稳定；多尺寸权重与推理代码全开源。 |
 
 ### 十一、🗄️ 向量数据库
 
@@ -621,6 +623,8 @@
 | [**Gemini 4 Carbon**](https://www.theverge.com/tech/1021339/google-gemini-4-carbon-cybersecurity-frontier) | ⭐ — | Google | 2026-10-31 · 未公布 | 🆕 在更新、更难的基准上**重回世界第一**，网络安全防御显著跃升；但访问受限，事实知识幻觉率高于前代 Argon。 |
 | [**LongCat-2.5**](https://baijiahao.baidu.com/s?id=1881449720051839293) | ⭐ — | 美团 | 2026-11-10 · 1.6T 总参数 / 480 亿激活 | **「面向长程智能体任务的原生多模态模型」** MIT 协议开源，支持商用推理与二次训练且无需额外授权；100 万 token 上下文，视觉信号表示为多层级离散 token 与文本共用，训练全程国产算力。 |
 | [**MiniMax H3-Image**](https://baijiahao.baidu.com/s?id=1881558442793419661) | ⭐ — | MiniMax | 2026-11-10 · 未公开 | **「10 秒出 4K 图的开放权重」** 衍生自 H3，支持文生图 / 图像参考 / 图像编辑，最多 16 张参考图、4096×4096 输出；发布即拿下 Artificial Analysis 文生图与图像编辑开放权重双榜第一。 |
+| [**Axion 1.0**](https://github.com/bytedance/axion1_0) | ⭐ 新项目 | 字节 + 杜克 / 马里兰 / UB | 2026-11-21 · 122B | **「极简配方的智能体基础模型」** 两阶段 SFT + RL，全程仅约 1.8 万训练样本，不做 mid-training / DPO / OPD；主打把功夫下在数据构造上。 |
+| [**Xing4.1-Preview**](https://baike.baidu.com/item/Xing4.1/69855263) | ⭐ — | 中国电信星辰 | 2026-11-23 · 285B / 17B 激活 | **「全国产算力闭环」** MoE 架构，1M 上下文，Apache 2.0；全程 8192 张昇腾 910C + 昇思 MindSpore 训练，未使用英伟达硬件与 CUDA，并公开 32 页技术报告。 |
 
 > 📌 **趋势判断（10 月下旬更新）**
 >
@@ -751,15 +755,15 @@
 
 ## 📌 说明
 
-1. ✅ **数据通过全网实时搜索 + GitHub API 获取**（内容调研截止 **2026-11-02**，星数刷新至 **2026-11-16**），综合 GitHub 日榜/周榜/月榜、YourTools 趋势榜、技术媒体（量子位、机器之心、VentureBeat、TechCrunch、The Verge、WIRED、MIT TR、Reuters）与每日 AI 研究简报等多源交叉验证。
-2. 📚 覆盖 **23 大类别、455 条目**（去重后实时统计），涵盖 Agent 生态全链路（框架 → 技能 → 记忆 → 推理 → 安全 → 具身 → **学习教程**）。
+1. ✅ **数据通过全网实时搜索 + GitHub API 获取**（内容调研截止 **2026-11-02**，星数刷新至 **2026-11-30**），综合 GitHub 日榜/周榜/月榜、YourTools 趋势榜、技术媒体（量子位、机器之心、VentureBeat、TechCrunch、The Verge、WIRED、MIT TR、Reuters）与每日 AI 研究简报等多源交叉验证。
+2. 📚 覆盖 **23 大类别、458 条目**（去重后实时统计），涵盖 Agent 生态全链路（框架 → 技能 → 记忆 → 推理 → 安全 → 具身 → **学习教程**）。
 3. 🔗 项目标题均内联 **GitHub / HuggingFace / 报道出处**链接。⚠️ 部分新上榜项目**暂未核实到官方仓库**，链接先指向报道出处，后续版本补正（如 Reflection Beam、MiMo-V2.6-Flash、Ternary-Bonsai-2、DeepInfer 等）。
-4. 📏 **Star 口径说明**：星数于 **2026-11-16** 经 GitHub API 统一刷新（455 条中 422 条取得读数）。为保持表格整洁，日期标注不再逐条展示，**每条数据的精确采集时间记录在 `data/projects.json` 的 `stars_as_of` 字段**；本次未取到读数的条目沿用上一版数值。不同来源仍可能有小幅波动，数据仅供参考。
+4. 📏 **Star 口径说明**：星数于 **2026-11-30** 经 GitHub API 统一刷新（458 条中 422 条取得读数）。为保持表格整洁，日期标注不再逐条展示，**每条数据的精确采集时间记录在 `data/projects.json` 的 `stars_as_of` 字段**；本次未取到读数的条目沿用上一版数值。不同来源仍可能有小幅波动，数据仅供参考。
 5. 🆕 标记为本次更新新增的项目或重大变更；⚠️ 标记为需要注意的风险（CVE、争议、口径存疑）。
 6. 📐 **表格统一为 5 列**：项目类表为「项目 / Stars / 语言 / 出品方 / 简介」，模型表为「模型 / Stars / 出品方 / 发布 · 参数 / 简介」，目录与速览等功能表同样按 5 列组织。出品方取自项目官方仓库所属组织，非 GitHub 项目标注为「—」。
 7. 🧹 **历次整理动作**：修复被空行切断的表格、删除 43 行完全重复的表格行、合并跨章节重复条目、修正梯队错位、全篇统一 5 列并按 Star 降序排列、补齐目录与「选型四问」；本轮新增 22 个条目并刷新头部项目 Star。
 8. 🔍 **本轮查漏补缺**：以 [awesome-LLM-resources · 智能体 Agents](https://github.com/WangRongsheng/awesome-LLM-resources#智能体-agents) 为对照清单逐条比对，补入 **38 个此前缺失的项目**（含 pi 11.96 万、AutoGen 6.17 万、Coze Studio 2.18 万、agent-zero 1.97 万、rowboat 1.81 万、Qwen-Agent 1.72 万等），Star 与语言均通过 **GitHub API（2026-11-03）实时读取**。该清单中的 `AgentScope` 重复出现两次（本表只保留一条）；`AgentsMesh`、`BitFun`、`meta-llama/llama-agentic-system` 三个仓库当前无法解析（404 / 未公开），暂未收录。
-9. 🗂️ **结构化数据**：`data/projects.json` 由 `scripts/extract.mjs` 从本文抽取（455 条，含星数、采集日期、语言、分类、梯队），供检索与自动化脚本使用；README 仍是唯一事实来源，数据文件仅为派生索引。
+9. 🗂️ **结构化数据**：`data/projects.json` 由 `scripts/extract.mjs` 从本文抽取（458 条，含星数、采集日期、语言、分类、梯队），供检索与自动化脚本使用；README 仍是唯一事实来源，数据文件仅为派生索引。
 10. *整理不易，如有遗漏或错误欢迎指出 🙏*
 
 ## 🤝 贡献指南
