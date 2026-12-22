@@ -5,9 +5,9 @@
 
 > 🤖 数据来源：GitHub API / GitHub Trending / 技术媒体交叉验证 | 数据真实可查
 >
-> 📊 收录 **23 大类 / 486 个开源项目**，统一 5 列表格；星数经 GitHub API 实测，精确采集时间见 `data/projects.json` 的 `stars_as_of` 字段。
+> 📊 收录 **23 大类 / 494 个开源项目**，统一 5 列表格；星数经 GitHub API 实测，精确采集时间见 `data/projects.json` 的 `stars_as_of` 字段。
 >
-> 📅 最新分析：[2026-12-17 · Agent 生态周报](analysis/2026-12-17.md) — 覆盖 12.11—12.17 的星数变化、重大事件与趋势判断。
+> 📅 最新分析：[2026-12-22 · Agent 生态周报](analysis/2026-12-22.md) — 覆盖 12.14—12.22 的星数变化、重大事件与趋势判断。
 
 ![AI 开发者必备 Agent 开源生态图谱](assets/intro.png)
 
@@ -16,29 +16,29 @@
 | 分类     | 章节              | 一句话定位                           |   条目数   | 头部项目                |
 | :----- | :-------------- | :------------------------------ | :-----: | :------------------ |
 | 一 | 🤖 Agent 框架 | 从「能跑」到「带缰绳」，百亿俱乐部扩容 | 112 | REA |
-| 二 | 🧩 Agent Skills | GitHub 涨星最快品类，已卷到专业工具链 | 26 | Superpowers |
+| 二 | 🧩 Agent Skills | GitHub 涨星最快品类，已卷到专业工具链 | 28 | Superpowers |
 | 三 | 🦞 个人 AI 助手 | 全平台常驻，本地优先成主流 | 12 | OpenClaw |
-| 四 | 🚀 AI 编程 / 开发工具 | 编码 Agent 三强 + 评审 / 并行 / 逆向三新层 | 40 | Codex CLI |
+| 四 | 🚀 AI 编程 / 开发工具 | 编码 Agent 三强 + 评审 / 并行 / 逆向三新层 | 41 | Codex CLI |
 | 五 | 📚 RAG & 知识库 | 企业知识平台 / 上下文数据库 / 会话记忆三层分化 | 33 | claude-mem |
-| 六 | ⚡ 推理 & 部署 | 本地推理 + 网关 + 国产算力解绑 | 24 | Ollama |
+| 六 | ⚡ 推理 & 部署 | 本地推理 + 网关 + 国产算力解绑 | 25 | Ollama |
 | 七 | 🏋️ 训练 / 微调 | LoRA 生态稳定盘 | 10 | Unsloth |
-| 八 | 🎨 图像 / 视频生成 | 开源剪辑与 Agent 视频流水线 | 27 | SD WebUI |
+| 八 | 🎨 图像 / 视频生成 | 开源剪辑与 Agent 视频流水线 | 28 | SD WebUI |
 | 九 | 🎤 语音 / 音频 | 本地语音工作室双雄 | 13 | Whisper |
 | 十 | 👁️ 计算机视觉 | OCR 与分割 | 8 | OpenCV |
 | 十一 | 🗄️ 向量数据库 | 六强格局 | 6 | Milvus |
 | 十二 | 🔢 嵌入 / 检索 | 多模态嵌入补位 | 3 | Jina |
 | 十三 | 🔌 协议 / 标准化 | MCP 事实标准 + Agent-Native 工具层 | 18 | awesome-mcp-servers |
 | 十四 | 🖥️ UI 平台 | 开源 Chat 界面 | 5 | Open WebUI |
-| 十五 | 🔄 工作流自动化 | 低代码 + Agent 节点 | 15 | n8n |
+| 十五 | 🔄 工作流自动化 | 低代码 + Agent 节点 | 17 | n8n |
 | 十六 | 📈 监控 / 评估 | 可观测性与评测 | 5 | LangFuse |
 | 十七 | 🛡️ AI 安全与防护 | 事前扫描 + 事中拦截 + 事后审计 | 14 | strix |
 | 十八 | 💰 AI 金融 / 量化 | 多 Agent 投研 | 5 | TradingAgents |
 | 十九 | 🏢 Agent 办公自动化 | 并行 Agent 调度与 Office 套件 | 5 | orca |
-| 二十 | 🧠 大模型（开源权重） | 开源 vs 开权重之争 | 35 | DeepSeek-V3/V4 |
+| 二十 | 🧠 大模型（开源权重） | 开源 vs 开权重之争 | 36 | DeepSeek-V3/V4 |
 | 二十一 | 🏗️ 基础框架 | 底座稳定盘 | 9 | TensorFlow |
 | 二十二 | 🤖 具身智能 / 机器人 | 世界模型 + VLA | 12 | UnifoLM-WLA-1.0 |
 | 二十三 | 📚 AI 学习教程 / 路线图 | 开源书 / 体系课 / 从零实现 / Cookbook / 中文社区 | 49 | awesome-llm-apps |
-| **合计** | **23 大类** | **框架 → 技能 → 记忆 → 推理 → 安全 → 具身 → 教程** | **486** | — |
+| **合计** | **23 大类** | **框架 → 技能 → 记忆 → 推理 → 安全 → 具身 → 教程** | **494** | — |
 
 ## 📅 分析存档
 
@@ -46,6 +46,7 @@
 
 | 日期 | 覆盖区间 | 内容 |
 | :---: | :--- | :--- |
+| [2026-12-22](analysis/2026-12-22.md) | 12-14 — 12-22 | 一周星数对比 · 重大变化速览 · 趋势判断 · 新增收录 |
 | [2026-12-17](analysis/2026-12-17.md) | 12-11 — 12-17 | 一周星数对比 · 重大变化速览 · 趋势判断 · 新增收录 |
 | [2026-12-11](analysis/2026-12-11.md) | 12-01 — 12-11 | 一周星数对比 · 重大变化速览 · 趋势判断 · 新增收录 |
 | [2026-12-01](analysis/2026-12-01.md) | 11-18 — 12-01 | 两周星数对比 · 重大变化速览 · 趋势判断 · 新增收录 |
@@ -222,6 +223,8 @@
 | [**expo/skills**](https://github.com/expo/skills) | ⭐ **4.4k** | Shell | Expo | 🆕 面向 Expo 项目的官方 Agent 技能集。**框架方开始自己发技能**，技能从社区自发转向生态标配。 |
 | [**awesome-design-md**](https://github.com/VoltAgent/awesome-design-md) | ⭐ **143k** | — | VoltAgent | **「给编码 Agent 的品牌设计语汇」** 汇总各大品牌设计系统的 DESIGN.md，放进项目即可让 Agent 生成风格一致的 UI；本周 +6,790，是 Agent Skills 里罕见的「纯文档」高星项目。 |
 | [**taste-skill**](https://github.com/Leonxlnx/taste-skill) | ⭐ **132k** | JavaScript | Leonxlnx | **「给编码 Agent 装品味」** 一套艺术指导 + 参考图 + 浏览器检查的技能包，用来替代千篇一律的 AI 生成页面；Skills 从「工具链」卷向「审美」的代表。 |
+| [**claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | ⭐ **75k** | HTML | shanraisshan | **「Agentic Engineering 实践手册」** 从 vibe coding 到 agentic engineering，84 条技巧每条标注出处；本周 +4,857 星，是 Skills 从「能力包」卷向「方法论」的代表。 |
+| [**gemini-skills**](https://github.com/google-gemini/gemini-skills) | ⭐ **7.6k** | Python | Google | **「Gemini 官方技能库」** 面向 Gemini API / SDK 与模型交互的 Skills，覆盖文本、图像、音乐、语音、实时音视频与 RAG；让编码助手按最新 SDK 写 Gemini 应用。 |
 
 > 📦 **分发之争（10 月新增观察）**：同一周冒出三个「官方插件仓库」——[**cursor/plugins**](https://github.com/cursor/plugins) 1.15 万⭐（Cursor 把插件规范与官方插件公开，周增 +1,140）、[**anthropics/knowledge-work-plugins**](https://github.com/anthropics/knowledge-work-plugins) 2.97 万⭐（面向销售/支持/产品/法务/金融/生物研究等角色的插件，10 月 9—11 日连续三天日榜）、**claude-plugins-official 3.84 万 / claude-plugins-community 4,652**。
 >
@@ -290,6 +293,7 @@
 | [**Plannotator**](https://github.com/backnotprop/plannotator) | ⭐ **17.7k** | — | backnotprop | **「编码 Agent 的审稿台」**：把 Agent 的计划、文档与 diff 放进本地浏览器逐段批注，意见回传为下一轮输入；已接入 Claude Code / Codex / Copilot CLI / Gemini CLI / OpenCode 等十种宿主。Apache-2.0 / MIT。 |
 | [**gstack**](https://github.com/garrytan/gstack) | ⭐ **145k** | TypeScript | garrytan | **「让 Agent 写的代码可被信任」** 提交前做审查、QA 与破坏性命令防护，输出自带证据的 PR；把「AI 写的代码要不要合并」变成可审计流程。 |
 | [**Adnify**](https://gitee.com/adnaan/adnify) | ⭐ **186** | TypeScript | adnaan | **「本地 AI 智能体 IDE」** 具备自主规划、编码调试与上线部署能力，全程参与项目构建；Gitee GVP 项目。 |
+| [**Rattle**](https://github.com/anthropics/rattle) | ⭐ **30k** | Rust | Anthropic | **「给 AI 写的代码做数学证明」** 类 Rust 依赖类型语言，把形式化验证贯通到 x86 机器码；仓库自带 Agent Skills 指导 AI 写实现与证明。Apache-2.0，研究预览版，官方注明不维护、禁用于生产。 |
 
 ### 五、📚 RAG & 知识库（含 Agent 记忆层，2026 年 10 月最拥挤赛道）
 
@@ -378,6 +382,7 @@
 | [**magnitude**](https://github.com/magnitudedev/magnitude) | ⭐ **23.5k** | Rust | magnitudedev | **「把模型拆到显卡、内存和硬盘」** 开源推理引擎，按显存 / 内存 / SSD 分层卸载；RTX 3060 12GB + 32GB 内存跑 66GB 模型约 17 tok/s，macOS / Linux 一条命令安装。 |
 | [**omlx**](https://github.com/jundot/omlx) | ⭐ **26.1k** | Python | jundot | **「Apple Silicon 的推理服务器」** 支持连续批处理与 SSD 缓存，从 macOS 菜单栏直接管理，专为统一内存架构优化。 |
 | [**dsh-our-free-model**](https://github.com/Ebony-Vinyl/dsh-our-free-model) | ⭐ **100k** | JavaScript | Ebony-Vinyl | **「dsh 的免费模型通道」** 装成插件即可免登录、免注册、免 API Key 使用 DeepSeek V4.1 Flash、Kimi K3 等前沿模型；模型接入层正在被插件化。 |
+| [**muse-inference**](https://github.com/meta-models/muse-inference) | ⭐ 新项目 | — | Meta | **「Meta 本地推理引擎」** 配合 Muse Glimmer 1.5 开源，4-bit 量化后 30B 模型 + 1M KV 缓存可装进 32GB 内存；附 DFlash-2 投机解码，RTX 5090 上达 271.8 tok/s。Apache-2.0。 |
 
 > ⚠️ **重要变更**：HuggingFace TGI（text-generation-inference）已于 2026 年 3 月 21 日进入维护模式，官方引导用户迁移至 vLLM / SGLang / llama.cpp / MLX。
 >
@@ -429,6 +434,7 @@
 | [**open-higgsfield**](https://github.com/wide-trace/open-higgsfield) | ⭐ **11.8k** | TypeScript | wide-trace | 🆕 **2026年8月26日开源**。图像和视频生成工作室——一条Prompt栏，每个模型独立设置，所有成品统一画廊管理。将分散的生成模型统一到一个工作台界面。 |
 | [**Concat**](https://github.com/jub0t/Concat) | ⭐ **28.8k** | Rust | jub0t | 🆕 **2026年8月25日开源**，AGPL-3.0。又一个开源CapCut替代，Rust渲染内核。与OpenCut形成开源视频编辑双雄格局。 |
 | [**Kinema**](https://gitee.com/smallc/Kinema) | ⭐ **235** | Python | smallchill | **「AI 漫剧 / 电影生产流水线」** 由 Codex、Claude Code 驱动，多层智能规划章节与分镜，统一管理角色、场景、道具与视觉资产，贯通策划到成片。 |
+| [**cinetic**](https://github.com/Leonxlnx/cinetic) | ⭐ **9.1k** | TypeScript | Leonxlnx | **「让编码 Agent 拍产品发布片」** 用代码生成电影级片头与动效，覆盖发布介绍、功能演示、数据图解与文字动画；MIT 协议，与 taste-skill 同作者。 |
 
 ### 九、🎤 语音 / 音频
 
@@ -534,6 +540,8 @@
 | [**liteFlow**](https://gitee.com/dromara/liteFlow) | ⭐ **7.6k** | Java | dromara | **「把 Agent 当普通组件编排」** 组件式规则引擎，用 DSL 把 AI Agent 与业务逻辑放进同一条流程，支持同步 / 异步、动态编排与热部署。 |
 | [**MaxKB4j**](https://gitee.com/taisan/MaxKB4j) | ⭐ **1.9k** | Java | 泰山AI | **「Java 版 LLMOps 平台」** 借鉴 MaxKB / AIFlowy / Dify / FastGPT，用 Java 重做工作流与 RAG，面向智能客服与企业知识库。 |
 | [**lingclaw**](https://gitee.com/aizuda/lingclaw) | ⭐ **1.2k** | Java | aizuda | **「大模型 + 小模型 AI 中台」** 多系统多平台接入，用垂直小模型（如人脸识别）补大模型短板，识别结果回传大模型增强交互。 |
+| [**ragent**](https://gitee.com/nageoffer/ragent) | ⭐ **263** | Java | nageoffer | **「企业级 Agentic RAG 全链路」** 文档解析、多路检索、意图识别、问题重写、会话记忆、MCP 工具调用与深度思考，面向真实业务场景的完整工程实现。 |
+| [**BizBuddy**](https://gitee.com/zl3624/biz-buddy) | ⭐ **241** | Java | 张磊 | **「企业级智能业务运行平台」** 以 AgentScope Java 为内核，入口 Agent 按意图委派专家；含写操作人工确认（HITL）、长期记忆、MCP 双向集成、沙箱隔离与全链路审计。 |
 
 ### 十六、📈 监控 / 评估
 
@@ -653,6 +661,7 @@
 | [**Qwen4-35B-A3B**](https://baike.baidu.com/item/Qwen4-35B-A3B/69968181) | ⭐ — | 阿里通义千问 | 2026-12-04 · 35B / 3B 激活 | **「小激活 + 大嵌入」** 350 亿主参、38 亿激活，另带 205 亿 n-gram 嵌入表（BF16 总参 56.8B），1M 上下文，原生多模态，Apache-2.0；首日登顶 Hugging Face。 |
 | [**Amazon Ergo**](https://baike.baidu.com/item/Ergo/69937501) | ⭐ — | Amazon | 2026-12-01 · 1.1T / 550 亿激活 | **「云厂商的开放权重首秀」** 1M 上下文、12.8 万最大输出，跑在自研 Trainium3 上；支持 SGLang / vLLM，兼容 Claude Code / Codex / OpenCode / Kiro，自定义开放权重许可。 |
 | [**MiniMax M4**](https://news.aibase.com/zh/news/790514323911571225) | ⭐ — | MiniMax | 2026-12-07 · 2.74T / 660 亿激活 | **「按国产芯片设计的万亿开源模型」** 原生多模态 MoE，1M 上下文，已完成昇腾 950DT 与平头哥真武 M890 适配，权重待安全评估后开放。 |
+| [**Muse Glimmer 1.5**](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) | ⭐ 新项目 | — | Meta | 2026-12-18 · 30B / 稠密 | **「30B 本地智能体模型」** 稠密多模态，1M 上下文，强化编程与 Agent 任务；BF16 与量化权重全开源（Apache-2.0），4-bit 后 32GB 内存可跑，智能体编程跑分追平 2.8T 闭源模型。 |
 
 > 📌 **趋势判断（10 月下旬更新）**
 >
@@ -785,15 +794,15 @@
 
 ## 📌 说明
 
-1. ✅ **数据通过全网实时搜索 + GitHub API 获取**（内容调研截止 **2026-11-02**，星数刷新至 **2026-12-14**），综合 GitHub 日榜/周榜/月榜、YourTools 趋势榜、技术媒体（量子位、机器之心、VentureBeat、TechCrunch、The Verge、WIRED、MIT TR、Reuters）与每日 AI 研究简报等多源交叉验证。
-2. 📚 覆盖 **23 大类别、486 条目**（去重后实时统计），涵盖 Agent 生态全链路（框架 → 技能 → 记忆 → 推理 → 安全 → 具身 → **学习教程**）。
+1. ✅ **数据通过全网实时搜索 + GitHub API 获取**（内容调研截止 **2026-12-22**，星数刷新至 **2026-12-21**），综合 GitHub 日榜/周榜/月榜、YourTools 趋势榜、技术媒体（量子位、机器之心、VentureBeat、TechCrunch、The Verge、WIRED、MIT TR、Reuters）与每日 AI 研究简报等多源交叉验证。
+2. 📚 覆盖 **23 大类别、494 条目**（去重后实时统计），涵盖 Agent 生态全链路（框架 → 技能 → 记忆 → 推理 → 安全 → 具身 → **学习教程**）。
 3. 🔗 项目标题均内联 **GitHub / HuggingFace / 报道出处**链接。⚠️ 部分新上榜项目**暂未核实到官方仓库**，链接先指向报道出处，后续版本补正（如 Reflection Beam、MiMo-V2.6-Flash、Ternary-Bonsai-2、DeepInfer 等）。
-4. 📏 **Star 口径说明**：星数于 **2026-12-14** 经 GitHub API 统一刷新（486 条中 447 条取得读数）。为保持表格整洁，日期标注不再逐条展示，**每条数据的精确采集时间记录在 `data/projects.json` 的 `stars_as_of` 字段**；本次未取到读数的条目沿用上一版数值。不同来源仍可能有小幅波动，数据仅供参考。
+4. 📏 **Star 口径说明**：星数于 **2026-12-21** 经 GitHub API 统一刷新（494 条中 453 条取得读数）。为保持表格整洁，日期标注不再逐条展示，**每条数据的精确采集时间记录在 `data/projects.json` 的 `stars_as_of` 字段**；本次未取到读数的条目沿用上一版数值。不同来源仍可能有小幅波动，数据仅供参考。
 5. 🆕 标记为本次更新新增的项目或重大变更；⚠️ 标记为需要注意的风险（CVE、争议、口径存疑）。
 6. 📐 **表格统一为 5 列**：项目类表为「项目 / Stars / 语言 / 出品方 / 简介」，模型表为「模型 / Stars / 出品方 / 发布 · 参数 / 简介」，目录与速览等功能表同样按 5 列组织。出品方取自项目官方仓库所属组织，非 GitHub 项目标注为「—」。
 7. 🧹 **历次整理动作**：修复被空行切断的表格、删除 43 行完全重复的表格行、合并跨章节重复条目、修正梯队错位、全篇统一 5 列并按 Star 降序排列、补齐目录与「选型四问」；本轮新增 22 个条目并刷新头部项目 Star。
 8. 🔍 **本轮查漏补缺**：以 [awesome-LLM-resources · 智能体 Agents](https://github.com/WangRongsheng/awesome-LLM-resources#智能体-agents) 为对照清单逐条比对，补入 **38 个此前缺失的项目**（含 pi 11.96 万、AutoGen 6.17 万、Coze Studio 2.18 万、agent-zero 1.97 万、rowboat 1.81 万、Qwen-Agent 1.72 万等），Star 与语言均通过 **GitHub API（2026-11-03）实时读取**。该清单中的 `AgentScope` 重复出现两次（本表只保留一条）；`AgentsMesh`、`BitFun`、`meta-llama/llama-agentic-system` 三个仓库当前无法解析（404 / 未公开），暂未收录。
-9. 🗂️ **结构化数据**：`data/projects.json` 由 `scripts/extract.mjs` 从本文抽取（486 条，含星数、采集日期、语言、分类、梯队），供检索与自动化脚本使用；README 仍是唯一事实来源，数据文件仅为派生索引。
+9. 🗂️ **结构化数据**：`data/projects.json` 由 `scripts/extract.mjs` 从本文抽取（494 条，含星数、采集日期、语言、分类、梯队），供检索与自动化脚本使用；README 仍是唯一事实来源，数据文件仅为派生索引。
 10. *整理不易，如有遗漏或错误欢迎指出 🙏*
 
 ## 🤝 贡献指南
